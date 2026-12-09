@@ -42,9 +42,9 @@
     "@slack/web-api": "^7.9.1",
     "drizzle-orm": "^0.44.7",
     "fetch-to-node": "^2.1.0",
-    "hono": "^4.12.7",
+    "hono": "^4.13.16",
     "jose": "^6.1.0",
-    "minimatch": "^10.2.1",
+    "minimatch": "^11.0.10",
     "oxfmt": "^0.42.0",
     "slack-block-builder": "^2.8.0"
   },

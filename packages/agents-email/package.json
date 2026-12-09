@@ -24,13 +24,13 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "nodemailer": "^8.0.4",
+    "nodemailer": "^10.1.4",
     "@react-email/components": "^0.0.36",
     "@react-email/render": "^1.1.2"
   },
   "peerDependencies": {
     "react": "^19",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^20.11.24",
@@ -40,7 +40,7 @@
     "react-dom": "^19.2.4",
     "typescript": "^6.0.2",
     "vitest": "^3.2.4",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "engines": {
     "node": ">=22.18.0"
